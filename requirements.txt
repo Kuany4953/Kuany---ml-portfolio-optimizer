@@ -1,0 +1,10 @@
+streamlit>=1.37
+pandas>=2.2
+numpy>=1.26
+yfinance>=0.2.52
+scikit-learn>=1.5
+scipy>=1.13
+plotly>=5.22
+matplotlib>=3.9
+seaborn>=0.13
+numba>=0.60
